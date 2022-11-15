@@ -61,6 +61,23 @@ function PROVENANCE_HASH() external view returns (string)
 |---|---|---|
 | _0 | string | undefined |
 
+### VERSION
+
+```solidity
+function VERSION() external view returns (uint256)
+```
+
+
+
+
+
+
+#### Returns
+
+| Name | Type | Description |
+|---|---|---|
+| _0 | uint256 | undefined |
+
 ### addExtension
 
 ```solidity
@@ -338,6 +355,23 @@ function isExtensionAdded(address _extension) external view returns (bool)
 | Name | Type | Description |
 |---|---|---|
 | _extension | address | undefined |
+
+#### Returns
+
+| Name | Type | Description |
+|---|---|---|
+| _0 | bool | undefined |
+
+### isOpenSeaTransferFilterEnabled
+
+```solidity
+function isOpenSeaTransferFilterEnabled() external view returns (bool)
+```
+
+
+
+
+
 
 #### Returns
 
@@ -1014,6 +1048,17 @@ function symbol() external view returns (string)
 |---|---|---|
 | _0 | string | undefined |
 
+### toggleOpenSeaTransferFilter
+
+```solidity
+function toggleOpenSeaTransferFilter() external nonpayable
+```
+
+
+
+
+
+
 ### tokenURI
 
 ```solidity
@@ -1417,6 +1462,22 @@ The quantity of tokens minted must be more than zero.
 
 
 
+
+### OperatorNotAllowed
+
+```solidity
+error OperatorNotAllowed(address operator)
+```
+
+
+
+
+
+#### Parameters
+
+| Name | Type | Description |
+|---|---|---|
+| operator | address | undefined |
 
 ### OwnerQueryForNonexistentToken
 
