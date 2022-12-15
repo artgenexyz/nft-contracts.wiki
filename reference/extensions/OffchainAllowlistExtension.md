@@ -1,4 +1,4 @@
-# OffchainAllowListExtension
+# OffchainAllowlistExtension
 
 
 
@@ -27,6 +27,30 @@ function __SALE_NEVER_STARTS() external view returns (uint256)
 |---|---|---|
 | _0 | uint256 | undefined |
 
+### calculateDigest
+
+```solidity
+function calculateDigest(address receiver, contract OffchainAllowlistExtension extension, uint96 amount) external pure returns (bytes32)
+```
+
+
+
+
+
+#### Parameters
+
+| Name | Type | Description |
+|---|---|---|
+| receiver | address | undefined |
+| extension | contract OffchainAllowlistExtension | undefined |
+| amount | uint96 | undefined |
+
+#### Returns
+
+| Name | Type | Description |
+|---|---|---|
+| _0 | bytes32 | undefined |
+
 ### claimedByAddress
 
 ```solidity
@@ -49,10 +73,27 @@ function claimedByAddress(address) external view returns (uint256)
 |---|---|---|
 | _0 | uint256 | undefined |
 
-### isWhitelisted
+### extensionSupply
 
 ```solidity
-function isWhitelisted(bytes signature, address receiver, uint256 amount, bytes32 data) external view returns (bool)
+function extensionSupply() external view returns (uint256)
+```
+
+
+
+
+
+
+#### Returns
+
+| Name | Type | Description |
+|---|---|---|
+| _0 | uint256 | undefined |
+
+### isValid
+
+```solidity
+function isValid(SignedAllowance allowance) external view returns (bool)
 ```
 
 
@@ -63,10 +104,7 @@ function isWhitelisted(bytes signature, address receiver, uint256 amount, bytes3
 
 | Name | Type | Description |
 |---|---|---|
-| signature | bytes | undefined |
-| receiver | address | undefined |
-| amount | uint256 | undefined |
-| data | bytes32 | undefined |
+| allowance | SignedAllowance | undefined |
 
 #### Returns
 
@@ -77,7 +115,7 @@ function isWhitelisted(bytes signature, address receiver, uint256 amount, bytes3
 ### mint
 
 ```solidity
-function mint(uint256 nTokens, uint256 maxAllowedAmount, bytes32 data, bytes signature) external payable
+function mint(uint256 amount, SignedAllowance allowance) external payable
 ```
 
 
@@ -88,10 +126,8 @@ function mint(uint256 nTokens, uint256 maxAllowedAmount, bytes32 data, bytes sig
 
 | Name | Type | Description |
 |---|---|---|
-| nTokens | uint256 | undefined |
-| maxAllowedAmount | uint256 | undefined |
-| data | bytes32 | undefined |
-| signature | bytes | undefined |
+| amount | uint256 | undefined |
+| allowance | SignedAllowance | undefined |
 
 ### nft
 
@@ -281,6 +317,22 @@ function updatePrice(uint256 _price) external nonpayable
 | Name | Type | Description |
 |---|---|---|
 | _price | uint256 | undefined |
+
+### updateSigner
+
+```solidity
+function updateSigner(address _signer) external nonpayable
+```
+
+
+
+
+
+#### Parameters
+
+| Name | Type | Description |
+|---|---|---|
+| _signer | address | undefined |
 
 ### updateStartTimestamp
 
