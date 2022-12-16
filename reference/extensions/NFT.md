@@ -10,40 +10,6 @@
 
 ## Methods
 
-### DEVELOPER
-
-```solidity
-function DEVELOPER() external pure returns (string _url)
-```
-
-
-
-
-
-
-#### Returns
-
-| Name | Type | Description |
-|---|---|---|
-| _url | string | undefined |
-
-### DEVELOPER_ADDRESS
-
-```solidity
-function DEVELOPER_ADDRESS() external pure returns (address payable _dev)
-```
-
-
-
-
-
-
-#### Returns
-
-| Name | Type | Description |
-|---|---|---|
-| _dev | address payable | undefined |
-
 ### addExtension
 
 ```solidity

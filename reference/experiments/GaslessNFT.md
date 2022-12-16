@@ -211,10 +211,10 @@ function extensionsLength() external view returns (uint256)
 |---|---|---|
 | _0 | uint256 | undefined |
 
-### forceWithdrawBuildship
+### forceWithdrawDeveloper
 
 ```solidity
-function forceWithdrawBuildship() external nonpayable
+function forceWithdrawDeveloper() external nonpayable
 ```
 
 
